@@ -81,20 +81,6 @@ const projects = [
     image: "images/React-Showcase.png"
   },
 
-   {
-title : "Responsive Portfolio",
-description: "A mobile-first personal portfolio website designed to showcase projects, skills, and contact information in a clean and accessible way. Built with vanilla web technologies, focusing on responsiveness, usability, and maintainable code. ",
-features: [
-      "Fully responsive layout using mobile-first design principles",
-      "Clean and intuitive navigation across all screen sizes",
-      "Organized folder structure and eusable styles"
-    ],
-    tech: "HTML, CSS, JavaScript",
-    live: "https://rildo-tola.github.io/phase-1-portfolio/",
-    github: "https://github.com/rildo-tola/phase-1-portfolio",
-    image: "images/Updated-Portfolio.png"
-  },
-
 ];
 
 
