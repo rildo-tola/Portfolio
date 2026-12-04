@@ -57,6 +57,30 @@ const projects = [
     image: "images/task-tracker.png"
   },
 
+  // Palm & Pepper — Restaurant Website Concept.
+{
+  title: "Palm & Pepper — Restaurant Website Concept",
+
+  description:
+    "A responsive restaurant website concept inspired by Nigerian cuisine, built to demonstrate professional business website development using HTML, CSS and JavaScript.",
+
+  features: [
+    "Responsive homepage and mobile navigation",
+    "Interactive food menu with category filtering",
+    "Restaurant story and food photography gallery",
+    "Contact information and opening-hours sections",
+    "Responsive layouts for desktop and mobile devices",
+    "Deployed using GitHub Pages"
+  ],
+
+  tech: "HTML5, CSS3, JavaScript",
+
+  live: "https://rildo-tola.github.io/pnp-restaurant/",
+
+  github: "https://github.com/rildo-tola/pnp-restaurant",
+
+  image: "images/pnp-restaurant.png"
+},
 
   {
     title: "React Project Showcase",
